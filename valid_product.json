@@ -1,0 +1,7 @@
+{
+    "name": "Laptop",
+    "price": 1200,
+    "category": "electronics",
+    "description": "High performance laptop",
+    "quantity": 2
+}
